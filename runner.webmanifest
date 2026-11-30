@@ -1,0 +1,33 @@
+{
+  "name": "Noah's Run",
+  "short_name": "Noah's Run",
+  "description": "Run down a forest path: lanes, jumps, slides, coins, Elgur and Cocio.",
+  "start_url": "./runner.html",
+  "scope": "./",
+  "id": "./runner.html",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "background_color": "#9cc3dc",
+  "theme_color": "#9cc3dc",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

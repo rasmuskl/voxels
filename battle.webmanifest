@@ -1,0 +1,33 @@
+{
+  "name": "5v5 Battle",
+  "short_name": "5v5 Battle",
+  "description": "A 5v5 auto-battler with voxel characters.",
+  "start_url": "./battle.html",
+  "scope": "./",
+  "id": "./battle.html",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "background_color": "#12151c",
+  "theme_color": "#12151c",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
